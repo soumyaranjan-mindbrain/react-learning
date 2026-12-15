@@ -1,0 +1,23 @@
+# React Learning
+
+A step-by-step React learning repository for beginners.
+
+---
+
+## Days
+
+- [day-1](day-1/README.md) - Understanding the React project structure (node_modules, public, src, index.html, package.json)
+- [day-2](day-2/README.md) - React Components, Import & Export, and simple CSS cards
+
+---
+
+## How to Run Any Day
+
+1. Open the day folder in your terminal:
+   cd day-2
+
+2. Install packages (only needed the first time):
+   npm install
+
+3. Start the app:
+   npm run dev
