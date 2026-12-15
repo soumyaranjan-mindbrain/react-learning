@@ -1,0 +1,23 @@
+/* Card 1 */
+.card1 {
+  background-color: crimson; /* sets the box color */
+  margin: 20px;              /* space OUTSIDE the box */
+  padding: 20px;             /* space INSIDE the box */
+  border-radius: 12px;       /* makes the corners round */
+}
+
+/* Card 2 */
+.card2 {
+  background-color: #e0f2fe; /* light blue color */
+  margin: 20px;              /* space OUTSIDE the box */
+  padding: 20px;             /* space INSIDE the box */
+  border-radius: 12px;       /* makes the corners round */
+}
+
+/* Card 3 */
+.card3 {
+  background-color: #dcfce7; /* light green color */
+  margin: 20px;              /* space OUTSIDE the box */
+  padding: 20px;             /* space INSIDE the box */
+  border-radius: 12px;       /* makes the corners round */
+}
