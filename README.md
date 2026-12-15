@@ -1,6 +1,6 @@
 # React Learning
 
-A step-by-step React learning repository for beginners.
+A step-by-step React learning repository.
 
 ---
 
