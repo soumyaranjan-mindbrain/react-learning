@@ -1,0 +1,37 @@
+/* Minimal card styling */
+.card {
+  margin: 20px;
+  /* space OUTSIDE the box */
+  padding: 20px;
+  /* space INSIDE the box */
+  border-radius: 12px;
+  /* makes the corners round */
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.greeting {
+  color: crimson;
+  font-size: 20px;
+  margin: 20px 0;
+  text-align: center;
+}

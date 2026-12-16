@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: black;
+}
+
+h1 {
+  color: white;
+  margin: 20px;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
