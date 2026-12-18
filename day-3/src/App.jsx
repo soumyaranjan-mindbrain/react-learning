@@ -6,11 +6,16 @@ import Card from "./components/Card";
 import Greeting from "./components/Greeting";
 import Badge from "./components/Badge";
 import Button from "./components/Button";
+import Test from "./components/test";
 
 const App = () => {
   return (
     <div>
       <h1>Learning Props in React</h1>
+      <Test body="This is a test body" />
+
+
+
 
       {/* Calling the same Card 3 times, passing different data (props) each time */}
       {/* Each line is Key="Value" -> React packs them into one props object */}
