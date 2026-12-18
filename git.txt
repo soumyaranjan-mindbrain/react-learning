@@ -1,0 +1,34 @@
+Basic Git Guide - Copy This Repo & Push to Your Own GitHub
+
+Step 1: Copy (Clone) this repo to your computer
+  git clone https://github.com/soumyaranjan-mindbrain/react-learning.git
+  -> Downloads a full copy of the project from GitHub onto your computer.
+
+  cd react-learning
+  -> Moves your terminal inside the downloaded react-learning folder.
+
+Step 2: Create your own empty repo on GitHub
+  1. Go to GitHub and click New Repository.
+  2. Give it a name (example: my-react-learning).
+  3. Do NOT check "Add a README" - keep it empty.
+  4. Copy your new repo URL (example: https://github.com/YOUR-USERNAME/my-react-learning.git).
+
+Step 3: Connect your local folder to your own GitHub repo
+  git remote set-url origin https://github.com/YOUR-USERNAME/my-react-learning.git
+  -> "origin" is the nickname for your GitHub link.
+  -> "set-url" changes that link from the teacher's repo to your own repo.
+
+Step 4: Push to your own GitHub
+  git push -u origin main
+  -> "push" uploads your code to GitHub ("origin" = your repo, "main" = main branch).
+  -> "-u" saves this as default so next time you can just type "git push".
+
+Step 5: Later, when you make changes
+  git add .
+  -> Marks all your changed/new files so Git knows you want to save them ("." means everything).
+
+  git commit -m "My changes"
+  -> Saves a snapshot of those files with a short message (-m) describing what you did.
+
+  git push
+  -> Uploads your new saved snapshot to your GitHub repo.
