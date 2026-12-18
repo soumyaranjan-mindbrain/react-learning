@@ -59,3 +59,31 @@ Example in src/App.jsx:
 ## 4. Mini-Exercise
 1. Change the text inside src/components/Greeting.jsx and see it update on the screen.
 2. Try adding <Greeting /> a second time inside src/App.jsx to see how components can be reused.
+
+---
+
+## 5. Interview Questions
+
+1. What is a React component, and why must component names start with a capital letter?
+   A component is a reusable JavaScript function that returns JSX (UI).
+   Capital letters tell React it is a custom component; lowercase names are treated as built-in HTML tags.
+
+2. What is the difference between a normal function component and an arrow function component?
+   Both define a React component and return JSX in the exact same way.
+   Arrow functions use shorter syntax (const Name = () => {}) and are common in modern React.
+
+3. What is the difference between export default and named export in JavaScript/React?
+   export default exports one main thing per file and can be imported with any name.
+   Named exports (export const X) can export multiple items and must be imported with curly braces { X }.
+
+4. Why do we split components into separate files inside a components folder?
+   It keeps code organized, easier to read, and simpler to debug.
+   Each component can also be reused across different pages without duplicating code.
+
+5. Why do we use className instead of class in JSX?
+   JSX is JavaScript, and class is already a reserved keyword in JavaScript for creating classes.
+   So React uses className to set CSS classes on HTML elements.
+
+6. Why don't we export anything from main.jsx?
+   main.jsx is the entry point of the app, loaded directly by index.html.
+   Since no other file imports main.jsx, there is nothing to export from it.
